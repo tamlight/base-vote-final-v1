@@ -168,6 +168,15 @@ export default function Home() {
                 <StatRow label="Network" value="Base Mainnet" darkMode={darkMode} />
             </div>
           </div>
+
+          <div className={`p-8 rounded-[32px] border ${darkMode ? 'bg-slate-900/40 border-slate-800' : 'bg-white border-slate-200 shadow-lg'}`}>
+            <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-6">Docs: Resolution mechanics</h3>
+            <div className={`space-y-4 text-sm font-medium leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+              <p>1. <strong className={darkMode ? 'text-white' : 'text-slate-900'}>Host Triggers:</strong> Only the original deployer (Host) of a poll has the authority to trigger the resolution phase.</p>
+              <p>2. <strong className={darkMode ? 'text-white' : 'text-slate-900'}>Majority Wins:</strong> The smart contract autonomously computes the winning side based on the highest <span className="text-indigo-500">number of unique voters</span>.</p>
+              <p>3. <strong className={darkMode ? 'text-white' : 'text-slate-900'}>Reward Claims:</strong> Users who voted for the winning outcome can instantly claim their initial bet plus a proportional share of the losing side's total pool.</p>
+            </div>
+          </div>
         </div>
 
         {/* Right: Polls List */}
